@@ -1,0 +1,18 @@
+{
+  "name": "Hindi Flappy Bird: Akshara Quest",
+  "short_name": "Akshara Quest",
+  "description": "Fly through letter gates and learn Hindi aksharas.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#102430",
+  "theme_color": "#1b3a4b",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

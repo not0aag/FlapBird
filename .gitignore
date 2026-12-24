@@ -1,1 +1,8 @@
+node_modules
+dist
+coverage
 .env
+.env.*
+.DS_Store
+*.local
+.vite
