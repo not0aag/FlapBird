@@ -1,19 +1,30 @@
 {
-  "name": "flapbird",
-  "version": "1.0.0",
-  "description": "Launch the files to play Flappy Bird Offline :) made by Alen",
-  "main": "flappybird.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
-  },
-  "keywords": [],
-  "author": "",
+  "name": "hindi-flappy-bird-akshara-quest",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Hindi Flappy Bird: Akshara Quest — an arcade language-learning game",
+  "type": "module",
   "license": "ISC",
-  "dependencies": {
-    "cors": "^2.8.5",
-    "dotenv": "^16.4.5",
-    "express": "^4.21.0",
-    "fluent-ffmpeg": "^2.1.3"
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write .",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@types/node": "^22.10.2",
+    "eslint": "^9.17.0",
+    "eslint-config-prettier": "^9.1.0",
+    "globals": "^15.14.0",
+    "prettier": "^3.4.2",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.18.1",
+    "vite": "^6.0.6",
+    "vitest": "^2.1.8"
   }
 }
